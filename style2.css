@@ -1,4 +1,8 @@
-/*-- CSS Reset --*/
+
+/* =========================
+   CSS RESET
+========================= */
+
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
 a, abbr, acronym, address, big, cite, code,
@@ -12,42 +16,67 @@ article, aside, canvas, details, embed,
 figure, figcaption, footer, header, hgroup,
 menu, nav, output, ruby, section, summary,
 time, mark, audio, video {
-   margin: 0;
-   padding: 0;
-   border: 0;
-   font-size: 100%;
-   font: inherit;
-   vertical-align: baseline;
-}
-/* HTML5 display-role reset for older browsers */
-article, aside, details, figcaption, figure,
-footer, header, hgroup, menu, nav, section {
-   display: block;
-}
-body {
-   line-height: 1;
-}
-ol, ul {
-   list-style: none;
-}
-blockquote, q {
-   quotes: none;
-}
-blockquote:before, blockquote:after,
-q:before, q:after {
-   content: '';
-   content: none;
-}
-table {
-   border-collapse: collapse;
-   border-spacing: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
 }
 
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+
+ol, ul {
+    list-style: none;
+}
+
+blockquote, q {
+    quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY AND PAGE LAYOUT
+========================= */
+
+html {
+    min-height: 100%;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    line-height: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    padding-top: 70px;
+    margin: 0;
+}
 
 /* =========================
    NAVIGATION BAR
 ========================= */
-
 
 nav {
     background-color: rgb(0, 0, 0);
@@ -219,139 +248,31 @@ nav .menu-btn:checked ~ .menu-icon .navicon::after {
     }
 }
 
-
 /* =========================
-   MAIN CONTENT
-========================= */
-
-main {
-    width: 100%;
-    height: 100vh;
-    height: 100dvh;
-    padding-top: 70px;
-    overflow: hidden;
-}
-
-/* =========================
-   HERO SECTION
-========================= */
-
-.hero {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    width: 100%;
-    height: calc(100vh - 70px);
-    height: calc(100dvh - 70px);
-
-    min-height: 0;
-    padding: 20px;
-    text-align: center;
-    overflow: hidden;
-}
-
-
-
-/* =========================
-   DESKTOP NAVIGATION
-========================= */
-
-@media (min-width: 769px) {
-
-    nav .menu {
-        display: flex;
-        float: right;
-        clear: none;
-        max-height: none;
-        height: 70px;
-        overflow: visible;
-    }
-
-    nav .menu li {
-        display: block;
-    }
-
-    nav .menu li a {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        height: 70px;
-        padding: 0 20px;
-        white-space: nowrap;
-    }
-
-    nav .menu-icon {
-        display: none;
-    }
-    /* =========================
-   CONTACT PAGE 
-========================= */
-}
-body {font-family: Helvetica;}
-* {box-sizing: border-box;}
-
-input[type=text], select, textarea {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  box-sizing: border-box;
-  margin-top: 6px;
-  margin-bottom: 16px;
-  resize: vertical;
-}
-
-input[type=submit] {
-  background-color: #000000;
-  color: white;
-  padding: 12px 20px;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-input[type=submit]:hover {
-  background-color: #000000;
-}
-
-.container {
-  border-radius: 5px;
-  background-color: #ffffff;
-  padding: 20px;
-}
-
-
-
-
-/* =========================
-   CONTACT PAGE
-========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Helvetica, Arial, sans-serif;
-}
-
-/* =========================
-   CONTACT PAGE POSITION
+   CENTERED CONTACT PAGE
 ========================= */
 
 .container {
     width: 90%;
     max-width: 800px;
     margin: 0 auto;
-
-    padding: 80px 20px 60px;
+    padding: 40px 20px;
 
     border-radius: 5px;
     background-color: #ffffff;
 
+    /* Fill available space */
     flex: 1;
+
+    /* Center contact form */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container form {
+    width: 100%;
 }
 
 /* =========================
@@ -383,10 +304,12 @@ body {
     margin-top: 6px;
     margin-bottom: 16px;
 
-    resize: vertical;
-
     font-family: Helvetica, Arial, sans-serif;
     font-size: 16px;
+}
+
+.container textarea {
+    resize: vertical;
 }
 
 /* =========================
@@ -411,28 +334,26 @@ body {
 .container input[type="submit"]:hover {
     background-color: #333333;
 }
+
 /* =========================
    STICKY FOOTER
 ========================= */
-
-html {
-    min-height: 100%;
-}
-
-body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    min-height: 100dvh;
-    padding-top: 70px;
-    margin: 0;
-}
-
-.container {
-    flex: 1;
-}
 
 footer {
     margin-top: auto;
     flex-shrink: 0;
     width: 100%;
+}
+
+/* =========================
+   MOBILE CONTACT PAGE
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        padding: 30px 15px;
+    }
+
+}
