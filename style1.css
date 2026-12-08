@@ -519,3 +519,18 @@ body.home-page > footer {
     flex-shrink: 0;
     width: 100%;
 }
+/* =========================
+   IPHONE SAFE AREA FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    html:has(body.home-page) {
+        background-color: black;
+    }
+
+    body.home-page > footer {
+        background-color: black;
+    }
+
+}
