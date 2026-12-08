@@ -569,6 +569,8 @@ nav .menu-btn:checked ~ .menu-icon .navicon::after {
     }
 
 }
+
+
 /* =========================
    STICKY FOOTER
 ========================= */
@@ -588,4 +590,45 @@ footer {
     margin-top: auto;
     flex-shrink: 0;
     width: 100%;
+}
+
+
+/* =========================
+   MOBILE SAFARI COLOR FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    /* Make Root Background Black */
+
+    html {
+        background-color: #000000 !important;
+        min-height: 100%;
+    }
+
+
+    /* Make Underlying Body Background Black */
+
+    body.photography-page {
+        background-color: #000000 !important;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+
+    /* Preserve White Photography Gallery */
+
+    body.photography-page > .gallery-container {
+        background-color: #ffffff;
+        width: 100%;
+    }
+
+
+    /* Extend Black Footer Into iPhone Safe Area */
+
+    body.photography-page > footer {
+        background-color: #000000 !important;
+        padding-bottom: calc(15px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
 }
