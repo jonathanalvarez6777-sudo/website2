@@ -519,18 +519,51 @@ body.home-page > footer {
     flex-shrink: 0;
     width: 100%;
 }
+
+
 /* =========================
-   IPHONE SAFE AREA FIX
+   MOBILE SAFARI COLOR FIX
 ========================= */
 
 @media (max-width: 768px) {
 
-    html:has(body.home-page) {
-        background-color: black;
+    /* Make the Root Background Black */
+
+    html {
+        background-color: #000000 !important;
+        min-height: 100%;
     }
 
+
+    /* Make the Underlying Body Background Black */
+
+    body.home-page {
+        background-color: #000000 !important;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+
+    /* Preserve White Main Content */
+
+    body.home-page > main {
+        background-color: #ffffff;
+    }
+
+
+    /* Preserve White Hero Section */
+
+    body.home-page .hero {
+        background-color: #ffffff;
+    }
+
+
+    /* Extend Black Footer Into iPhone Safe Area */
+
     body.home-page > footer {
-        background-color: black;
+        background-color: #000000 !important;
+        padding-bottom: calc(15px + env(safe-area-inset-bottom, 0px)) !important;
     }
 
 }
+
