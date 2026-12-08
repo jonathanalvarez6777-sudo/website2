@@ -394,6 +394,7 @@ nav .menu-btn:checked ~ .menu-icon .navicon::after {
     margin-bottom: 24px;
 }
 
+
 /* Remove Extra Space After Last Paragraph */
 
 .about-text p:last-child {
@@ -531,6 +532,8 @@ nav .menu-btn:checked ~ .menu-icon .navicon::after {
     }
 
 }
+
+
 /* =========================
    STICKY FOOTER
 ========================= */
@@ -559,4 +562,32 @@ body.about-page > footer {
     width: 100%;
     margin: 0;
     align-self: end;
+}
+
+
+/* =========================
+   IPHONE SAFE AREA FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    /* Black Background Behind Safari Safe Area */
+
+    html {
+        background-color: black;
+    }
+
+    /* Preserve White About Page Background */
+
+    body.about-page {
+        background-color: white;
+    }
+
+    /* Extend Footer Into Bottom Safe Area */
+
+    body.about-page > footer {
+        background-color: black;
+        padding-bottom: calc(17px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
 }
