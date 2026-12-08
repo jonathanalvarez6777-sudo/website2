@@ -391,21 +391,74 @@ footer {
 
 
 /* =========================
-   IPHONE SAFE AREA FIX
+   MOBILE SAFARI COLOR FIX
 ========================= */
 
 @media (max-width: 768px) {
 
+    /* Make Root Background Black */
+
     html {
-        background-color: black;
+        background-color: #000000 !important;
+        min-height: 100%;
     }
+
+
+    /* Make Underlying Body Background Black */
 
     body {
-        background-color: white;
+        background-color: #000000 !important;
+        min-height: 100vh;
+        min-height: 100dvh;
     }
 
+
+    /* Preserve Full-Width White Contact Area */
+
+    body > .container {
+        background-color: #ffffff;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        border-radius: 0;
+    }
+
+
+    /* Preserve Contact Form Width */
+
+    .container form {
+        width: 100%;
+        max-width: 800px;
+    }
+
+
+    /* Extend Black Footer Into iPhone Safe Area */
+
     footer {
-        background-color: black;
+        background-color: #000000 !important;
         padding-bottom: calc(15px + env(safe-area-inset-bottom, 0px)) !important;
     }
+
 }
+
+
+/* =========================
+   PRESERVE MOBILE FORM SPACING
+========================= */
+
+@media (min-width: 601px) and (max-width: 768px) {
+
+    .container form {
+        width: calc(90% - 4px);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .container form {
+        width: calc(95% - 1.5px);
+    }
+
+}
+
