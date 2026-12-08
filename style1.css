@@ -435,7 +435,7 @@ body.home-page .quote-image {
 
 
     /* =========================
-       FIXED MOBILE ILLUSTRATION
+       ENLARGED MOBILE ILLUSTRATION
     ========================= */
 
     body.home-page .hero::after {
@@ -446,13 +446,18 @@ body.home-page .quote-image {
         align-self: flex-start;
 
         flex: 1;
-        min-height: 350px;
+
+        /* Extra Space to Prevent Cropping */
+
+        min-height: 450px;
 
         background-image: url("websitehomepagebackground.jpg");
 
-        /* Prevent Illustration From Being Cropped */
+        /* Adjust Woman's Size Here */
 
-        background-size: contain;
+        background-size: 150% auto;
+
+        /* Adjust Woman's Position Here */
 
         background-position: left bottom;
         background-repeat: no-repeat;
