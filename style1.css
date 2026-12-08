@@ -434,7 +434,9 @@ body.home-page .quote-image {
     }
 
 
-    /* Mobile Illustration Below Quote */
+    /* =========================
+       FIXED MOBILE ILLUSTRATION
+    ========================= */
 
     body.home-page .hero::after {
         content: "";
@@ -444,13 +446,13 @@ body.home-page .quote-image {
         align-self: flex-start;
 
         flex: 1;
-        min-height: 250px;
+        min-height: 350px;
 
         background-image: url("websitehomepagebackground.jpg");
 
-        /* Enlarged Mobile Illustration */
+        /* Prevent Illustration From Being Cropped */
 
-        background-size: 150% auto;
+        background-size: contain;
 
         background-position: left bottom;
         background-repeat: no-repeat;
