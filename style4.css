@@ -628,6 +628,8 @@ nav .menu-btn:checked ~ .menu-icon .navicon::after {
     }
 
 }
+
+
 /* =========================
    STICKY FOOTER
 ========================= */
@@ -647,4 +649,32 @@ footer {
     margin-top: auto;
     flex-shrink: 0;
     width: 100%;
+}
+
+
+/* =========================
+   IPHONE SAFE AREA FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    /* Black Background Behind Safari Safe Area */
+
+    html {
+        background-color: black;
+    }
+
+    /* Preserve White Gallery Background */
+
+    body.gallery-page {
+        background-color: white;
+    }
+
+    /* Extend Footer Into Bottom Safe Area */
+
+    body.gallery-page > footer {
+        background-color: black;
+        padding-bottom: calc(15px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+
 }
