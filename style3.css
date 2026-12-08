@@ -566,27 +566,40 @@ body.about-page > footer {
 
 
 /* =========================
-   IPHONE SAFE AREA FIX
+   MOBILE SAFARI COLOR FIX
 ========================= */
 
 @media (max-width: 768px) {
 
-    /* Black Background Behind Safari Safe Area */
+    /* Make Root Background Black */
 
     html {
-        background-color: black;
+        background-color: #000000 !important;
+        min-height: 100%;
     }
 
-    /* Preserve White About Page Background */
+
+    /* Make Underlying Body Background Black */
 
     body.about-page {
-        background-color: white;
+        background-color: #000000 !important;
+        min-height: 100vh;
+        min-height: 100dvh;
     }
 
-    /* Extend Footer Into Bottom Safe Area */
+
+    /* Preserve White About Page Content */
+
+    body.about-page > .about-container {
+        background-color: #ffffff;
+        width: 100%;
+    }
+
+
+    /* Extend Black Footer Into iPhone Safe Area */
 
     body.about-page > footer {
-        background-color: black;
+        background-color: #000000 !important;
         padding-bottom: calc(17px + env(safe-area-inset-bottom, 0px)) !important;
     }
 
