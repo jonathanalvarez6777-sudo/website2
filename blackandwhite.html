@@ -4,11 +4,14 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- iPhone Safe Area Fix -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#000000">
 
     <title>JJJ Portfolio - Black and White Photography</title>
 
-    <link rel="stylesheet" href="style8.css">
+    <link rel="stylesheet" href="style8.css?v=2">
     <link rel="icon" type="image/x-icon" href="favicon3.ico">
 </head>
 
@@ -253,56 +256,60 @@
 
     </script>
 
-<!-- Website Footer -->
 
-<footer style="
-    background-color: black;
-    color: white;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 15px 20px;
-    text-align: center;
-    font-family: Helvetica, Arial, sans-serif;
-">
+    <!-- =========================
+         WEBSITE FOOTER
+    ========================== -->
 
-    <div style="
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 35px;
-        margin-bottom: 20px;
-        font-size: 15px;
+    <footer style="
+        background-color: black;
+        color: white;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 15px 20px;
+        padding-bottom: calc(15px + env(safe-area-inset-bottom, 0px));
+        text-align: center;
+        font-family: Helvetica, Arial, sans-serif;
     ">
 
-        <a href="aboutme.html"
-           style="color: white; text-decoration: none;">
-            About
-        </a>
+        <div style="
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 35px;
+            margin-bottom: 20px;
+            font-size: 15px;
+        ">
 
-        <a href="https://www.instagram.com/66jelo/"
-           target="_blank"
-           rel="noopener noreferrer"
-           style="color: white; text-decoration: none;">
-            Instagram
-        </a>
+            <a href="aboutme.html"
+               style="color: white; text-decoration: none;">
+                About
+            </a>
 
-        <a href="website2.html"
-           style="color: white; text-decoration: none;">
-            Contact
-        </a>
+            <a href="https://www.instagram.com/66jelo/"
+               target="_blank"
+               rel="noopener noreferrer"
+               style="color: white; text-decoration: none;">
+                Instagram
+            </a>
 
-    </div>
+            <a href="website2.html"
+               style="color: white; text-decoration: none;">
+                Contact
+            </a>
 
-    <p style="
-        color: #999999;
-        font-size: 12px;
-        line-height: 1.5;
-        margin: 0;
-    ">
-        &copy; 2026 Jonathan Alvarez
-    </p>
+        </div>
 
-</footer>
+        <p style="
+            color: #999999;
+            font-size: 12px;
+            line-height: 1.5;
+            margin: 0;
+        ">
+            &copy; 2026 Jonathan Alvarez
+        </p>
+
+    </footer>
 
 </body>
 
